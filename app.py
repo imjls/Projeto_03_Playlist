@@ -10,7 +10,8 @@ artistas = {'POP': ["Michael Jackson","Jão","Beyoncé"],
             'TRAP': ["Travis Scott","Matuê","WIU"]
 
 }
-
+st.sidebar.title("JaoList")
+st.sidebar.image('logo.png')
 
 
 genero_selecionado = st.sidebar.selectbox("Selecione o Genêro da Música", generos)
@@ -26,7 +27,7 @@ if genero_selecionado and musica_selecionada:
     st.write(f"**Livro selecionado:** {musica_selecionada}")
     st.write(f"**Gênero:** {genero_selecionado}")
     st.title(f"{musica_selecionada}")
-    st.image(f"{musica_selecionada}.png")
+    st.image(f"{musica_selecionada}.png",width=500)
     # st.write(f" O artista {musica_selecionada} foi um dos maiores do genero {genero_selecionado}")
 
 
@@ -154,7 +155,7 @@ Elas se tornaram conhecidas por unir **pop, MPB e folk**, conquistando uma legi�
 ### 🏆 Legado
 Anavitória é um dos maiores fenômenos da música brasileira contemporânea, levando mensagens de amor, amizade e autoconhecimento em suas canções.
 """)
-    st.video('https://www.youtube.com/watch?v=KS_TrJOQB-g')
+    st.video('https://www.youtube.com/watch?v=dXcxDI95hM4')
     #--------------------------------------------- Gilberto Gil -----------------------------------------------------------
 elif genero_selecionado== "MPB" and musica_selecionada == "Gilberto Gil":  
     st.markdown("""
